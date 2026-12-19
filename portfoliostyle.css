@@ -10,4 +10,10 @@ ul {
     background-color: blueviolet;
     height: 400px;
     width: 500px;
+    color: orange;
+    padding: 20px;
+}
+
+body {
+    margin: 100px;
 }
