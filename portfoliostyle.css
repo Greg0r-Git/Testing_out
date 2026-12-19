@@ -17,3 +17,21 @@ ul {
 body {
     margin: 100px;
 }
+
+.pic {
+    height: 300px;
+    width: 200px;
+    border: 5px solid black;
+}
+
+.main {
+    background-color: lightblue;
+}
+
+.type {
+    background-color: red;
+}
+
+.new {
+    background-color: brown;
+}
